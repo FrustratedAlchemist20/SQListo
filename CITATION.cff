@@ -11,9 +11,11 @@ authors:
     given-names: "Sergio"
     affiliation: "Universidad Autónoma de Madrid"
 
-version: "0.2.0"
+version: "0.2.1"
 
-doi: "10.5281/zenodo.24568313"
+date-released: "2026-11-30"
+
+doi: "10.5281/zenodo.24679073"
 
 license: MIT
 
