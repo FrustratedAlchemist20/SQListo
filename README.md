@@ -6,7 +6,7 @@
 
 [![GitHub release](https://img.shields.io/github/v/release/FrustratedAlchemist20/SQListo?include_prereleases)](https://github.com/FrustratedAlchemist20/SQListo/releases)
 
-[![DOI](https://zenodo.org/badge/github/1473396643.svg)](https://doi.org/10.5281/zenodo.24568313)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24679073.svg)](https://doi.org/10.5281/zenodo.24679073)
 
 
 # SQListo
