@@ -305,7 +305,7 @@ If you use SQListo in your research, please cite the corresponding software rele
 
 **Pérez Tabero, S. (2026).** SQListo: An AI Assistant for the Storage and Analysis of Molecular Dynamics Trajectories. Zenodo.
 
-**DOI:** [10.5281/zenodo.24568313](https://doi.org/10.5281/zenodo.24568313)
+**DOI:** [10.5281/zenodo.24679073](https://doi.org/10.5281/zenodo.24679073)
 
 Citation metadata is also available in the `CITATION.cff` file.
 
